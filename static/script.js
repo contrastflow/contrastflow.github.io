@@ -189,6 +189,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let focused = false;
     let offset = 0;
     let cycle = 0;
+    let cardStarts = [];
     let last = 0;
     const enabled = () => !paused && !document.hidden && !fullPlayers.some(v => !v.paused && !v.ended);
     const sync = () => {
@@ -231,11 +232,18 @@ document.addEventListener("DOMContentLoaded", () => {
       if (cycle > 0) offset = ((offset % cycle) + cycle) % cycle;
       track.style.transform = `translateX(${-offset}px)`;
     };
-    const measure = () => { cycle = track.children[cards.length].offsetLeft - cards[0].offsetLeft; render(); };
+    const measure = () => {
+      const start = cards[0].offsetLeft;
+      cardStarts = cards.map(card => card.offsetLeft - start);
+      cycle = track.children[cards.length].offsetLeft - start;
+      render();
+    };
     new ResizeObserver(measure).observe(track);
     ["prev", "next"].forEach(direction => {
       reel.querySelector(`.${direction}`).addEventListener("click", () => {
-        offset += (direction === "next" ? 1 : -1) * (cards[1].offsetLeft - cards[0].offsetLeft);
+        offset = direction === "next"
+          ? cardStarts.find(start => start > offset + 1) ?? 0
+          : cardStarts.findLast(start => start < offset - 1) ?? cardStarts.at(-1);
         render();
       });
     });
