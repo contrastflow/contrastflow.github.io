@@ -696,6 +696,7 @@ hr {
 @media (max-width: 640px) {
   .title { font-size: 26px; }
   .title br { display: none; }
+  .authors br { display: none; }
   .section { padding: 40px 18px; }
   .hero { padding: 48px 18px 28px; }
   .pair-grid, .grid-2x3 { grid-template-columns: 1fr; }

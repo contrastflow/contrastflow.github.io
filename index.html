@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="static/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="static/favicon.svg?v=cf">
 <title>ContrastFlow: Improving Generalist Policies via Contrastive Flow at Test-Time</title>
 <meta name="description" content="ContrastFlow: a test-time method that masks the visual tokens a generalist robot policy already attends to, and amplifies the contrast between the velocity predictions with and without them during flow integration. No additional training, no auxiliary models.">
 <meta name="robots" content="noindex, nofollow">
@@ -11,7 +11,7 @@
 <meta property="og:title" content="ContrastFlow: Improving Generalist Policies via Contrastive Flow at Test-Time">
 <meta property="og:description" content="Grounding the actions of a generalist policy in the visual regions it already localizes. No additional training, no auxiliary models.">
 <link rel="stylesheet" href="static/fonts/inter.css">
-<link rel="stylesheet" href="static/style.css?v=reel-native-ratio">
+<link rel="stylesheet" href="static/style.css?v=authors-v1">
 </head>
 <body>
 
@@ -49,6 +49,17 @@
 <header class="hero">
 <div class="hero-inner">
   <h1 class="title">Improving Generalist Policies via <br>Contrastive Flow at Test-Time</h1>
+  <p class="authors">
+    <a class="author" href="https://dwipddalal.github.io/" target="_blank" rel="noopener">Dwip Dalal</a><sup>1*</sup>,
+    <a class="author" href="https://www.linkedin.com/in/chahitj/" target="_blank" rel="noopener">Chahit Jain</a><sup>1*</sup>,
+    <a class="author" href="https://adipotnis.github.io/" target="_blank" rel="noopener">Aditya Potnis</a><sup>1</sup>,
+    <a class="author" href="https://www.paulpamichev.com/" target="_blank" rel="noopener">Paul Pamichev</a><sup>1</sup>,<br>
+    <a class="author" href="https://www.linkedin.com/in/yanlinchen2/" target="_blank" rel="noopener">Yanlin Chen</a><sup>2</sup>,
+    <a class="author" href="https://unnat.github.io/" target="_blank" rel="noopener">Unnat Jain</a><sup>3&dagger;</sup>,
+    <a class="author" href="https://slazebni.cs.illinois.edu/" target="_blank" rel="noopener">Svetlana Lazebnik</a><sup>1&dagger;</sup>
+  </p>
+  <p class="affiliations" style="font-size:15px;margin:0 0 4px;opacity:.85;"><sup>1</sup>University of Illinois Urbana-Champaign &nbsp;&nbsp; <sup>2</sup>Apple &nbsp;&nbsp; <sup>3</sup>University of California, Irvine</p>
+  <p class="affiliations" style="font-size:13px;margin:0 0 6px;opacity:.7;"><sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>&dagger;</sup>Equal advising</p>
 
 </div>
 </header>
@@ -259,16 +270,17 @@
     </div>
     <div class="real-eval-task">
       <h3 id="rw-eval-burette" class="real-eval-task-title"><img class="real-task-icon" src="static/icons/burette.svg" width="28" height="28" alt=""><span>Titration Task</span></h3>
+      <p class="real-eval-intro">For this task we show only the low camera, because the wrist camera’s upward angle captures people in the room.</p>
       <figure class="real-eval-comparison" data-task="burette" data-config="1">
 
         <div class="real-eval-grid">
           <article class="real-eval-view pi05" data-outcome="failure" data-behavior="failure" data-trial-id="b0d93866-fbf4-4d65-9f1f-021957bbf728">
             <div class="real-eval-method"><math aria-label="pi 0.5" display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal" style="font-style:italic">π</mi><mn>0.5</mn></msub></math> (Baseline)</div>
-            <video class="real-eval-policy" aria-label="Titration, Default Burette Position, baseline pi 0.5, low and wrist cameras" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.jpg?v=eval-approved-hq-v1"><source data-src="static/videos/realworld-eval/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.mp4?v=eval-approved-hq-v1" type="video/mp4"></video>
+            <video class="real-eval-policy" aria-label="Titration, Default Burette Position, baseline pi 0.5, low camera" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.jpg?v=low-camera-v1"><source data-src="static/videos/realworld-eval/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.mp4?v=low-camera-v1" type="video/mp4"></video>
           </article>
           <article class="real-eval-view contrastflow" data-outcome="success" data-behavior="success" data-trial-id="bb4d4e1c-ec77-4a37-86ae-afb7c3c06bcb">
             <div class="real-eval-method">ContrastFlow (Ours)</div>
-            <video class="real-eval-policy" aria-label="Titration, Default Burette Position, ContrastFlow, low and wrist cameras" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.jpg?v=eval-approved-hq-v1"><source data-src="static/videos/realworld-eval/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.mp4?v=eval-approved-hq-v1" type="video/mp4"></video>
+            <video class="real-eval-policy" aria-label="Titration, Default Burette Position, ContrastFlow, low camera" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.jpg?v=low-camera-v1"><source data-src="static/videos/realworld-eval/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.mp4?v=low-camera-v1" type="video/mp4"></video>
           </article>
         </div>
       </figure>
@@ -277,11 +289,11 @@
         <div class="real-eval-grid">
           <article class="real-eval-view pi05" data-outcome="failure" data-behavior="failure" data-trial-id="403383a3-af91-41ad-91df-5ed8b2491cad">
             <div class="real-eval-method"><math aria-label="pi 0.5" display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal" style="font-style:italic">π</mi><mn>0.5</mn></msub></math> (Baseline)</div>
-            <video class="real-eval-policy" aria-label="Titration, Burette Stand Shift, baseline pi 0.5, low and wrist cameras" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.jpg?v=eval-approved-hq-v1"><source data-src="static/videos/realworld-eval/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.mp4?v=eval-approved-hq-v1" type="video/mp4"></video>
+            <video class="real-eval-policy" aria-label="Titration, Burette Stand Shift, baseline pi 0.5, low camera" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.jpg?v=low-camera-v1"><source data-src="static/videos/realworld-eval/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.mp4?v=low-camera-v1" type="video/mp4"></video>
           </article>
           <article class="real-eval-view contrastflow" data-outcome="success" data-behavior="success" data-trial-id="f047bd0b-b8cb-4ceb-a4c9-cae856be6862">
             <div class="real-eval-method">ContrastFlow (Ours)</div>
-            <video class="real-eval-policy" aria-label="Titration, Burette Stand Shift, ContrastFlow, low and wrist cameras" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.jpg?v=eval-approved-hq-v1"><source data-src="static/videos/realworld-eval/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.mp4?v=eval-approved-hq-v1" type="video/mp4"></video>
+            <video class="real-eval-policy" aria-label="Titration, Burette Stand Shift, ContrastFlow, low camera" controls muted playsinline preload="none" data-speed="2" poster="static/videos/realworld-eval/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.jpg?v=low-camera-v1"><source data-src="static/videos/realworld-eval/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.mp4?v=low-camera-v1" type="video/mp4"></video>
           </article>
         </div>
       </figure>

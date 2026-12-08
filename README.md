@@ -20,7 +20,7 @@ A regular Git clone is sufficient; no private repositories or submodules are req
 | Path | What it is |
 | --- | --- |
 | `index.html` | Title, rolling video showcase, simulation videos, and real-world iPhone showcases and setup-camera evaluation comparisons |
-| `realworld-videos.html` | All 21 low/wrist evaluation comparisons, grouped by task and supplementary configuration labels |
+| `realworld-videos.html` | All 21 low/wrist evaluation comparisons, grouped by task and configuration |
 | `static/style.css`, `static/script.js` | Styles, playback focus, and section navigation |
 | `static/videos/` | All displayed browser-compatible MP4s and their video preview images |
 | `media/` | Video provenance and encoding records |
