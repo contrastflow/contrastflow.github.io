@@ -559,7 +559,7 @@ hr {
 }
 
 .sidenav {
-  --nav-scale: 1.2;
+  --nav-scale: 1.32;
   zoom: var(--nav-scale);
   position: fixed;
   top: 16px;
