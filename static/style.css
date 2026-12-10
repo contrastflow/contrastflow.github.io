@@ -559,6 +559,8 @@ hr {
 }
 
 .sidenav {
+  --nav-scale: 1.2;
+  zoom: var(--nav-scale);
   position: fixed;
   top: 16px;
   left: 16px;
@@ -566,7 +568,7 @@ hr {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   font-size: 13px;
-  max-height: calc(100vh - 32px);
+  max-height: calc((100vh - 32px) / var(--nav-scale));
   overflow-y: auto;
   z-index: 50;
   box-shadow: var(--shadow);
@@ -655,7 +657,7 @@ hr {
 
 @media (min-width: 1281px) {
   .section, .hero-inner, hr {
-    margin-left: max(calc((100% - var(--maxw)) / 2), 264px);
+    margin-left: max(calc((100% - var(--maxw)) / 2), 312px);
     margin-right: auto;
   }
   .hero-inner { transform: translateX(-24px); }
