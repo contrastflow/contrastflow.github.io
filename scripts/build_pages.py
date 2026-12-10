@@ -23,6 +23,32 @@ class AssetReferences(HTMLParser):
                     self.paths.append(url.path)
 
 
+# The site used to be a project site at /contrastflow2026.github.io/. Keep those
+# links working after the move to the root of contrastflow.github.io.
+LEGACY_PREFIX = "contrastflow2026.github.io"
+REDIRECT_PAGE = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{target}">
+<meta http-equiv="refresh" content="0; url={target}">
+<script>location.replace("{target}" + location.search + location.hash);</script>
+<title>Redirecting</title>
+</head>
+<body><p>This page has moved to <a href="{target}">{target}</a>.</p></body>
+</html>
+"""
+
+
+def write_legacy_redirects(output, pages):
+    legacy = output / LEGACY_PREFIX
+    legacy.mkdir()
+    for page in pages:
+        target = "/" if page.name == "index.html" else "/" + page.name
+        (legacy / page.name).write_text(REDIRECT_PAGE.format(target=target))
+
+
 def build(output, offline=False, compact_media=None):
     repo = Path(__file__).resolve().parent.parent
     output = output.resolve()
@@ -90,6 +116,8 @@ def build(output, offline=False, compact_media=None):
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(compact_media / asset, destination)
     (output / ".nojekyll").touch()
+    if not offline:
+        write_legacy_redirects(output, pages)
     for page, assets in page_assets.items():
         for asset in assets:
             if not (output / asset).is_file():

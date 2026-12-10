@@ -3,7 +3,7 @@
 Project website for **Improving Generalist Policies via Contrastive Flow at Test-Time (ContrastFlow)**.
 Static HTML with simulation and real-world videos.
 
-Live site: https://contrastflow.github.io/contrastflow2026.github.io/
+Live site: https://contrastflow.github.io/ (the old address https://contrastflow.github.io/contrastflow2026.github.io/ redirects here)
 
 ## View locally
 
