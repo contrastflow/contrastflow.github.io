@@ -3,12 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+/* Scale the page to the window so it looks the same on every screen. The design
+   reference is a 1680 px wide layout (a 1512 px window at 90% browser zoom). */
+(function () {
+  var REF = 1680, root = document.documentElement;
+  function fit() {
+    var w = window.innerWidth;
+    var z = (w < 900 || !(window.CSS && CSS.supports("zoom", "1"))) ? 1 : Math.min(1.35, Math.max(0.8, w / REF));
+    root.style.zoom = z;
+    root.style.setProperty("--page-zoom", z);
+    root.style.setProperty("--layout-h", (window.innerHeight / z) + "px");
+    root.classList.toggle("cf-wide", w / z >= 1281);
+  }
+  fit();
+  window.addEventListener("resize", fit);
+})();
+</script>
 <title>Titration Task | Head-to-head comparison of ContrastFlow and the π₀.₅ baseline</title>
 <meta name="description" content="Compare pi 0.5 and ContrastFlow across titration configurations, with the low camera view.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="static/favicon.svg?v=cf">
 <link rel="stylesheet" href="static/fonts/inter.css">
-<link rel="stylesheet" href="static/style.css?v=realworld-layout-v3">
+<link rel="stylesheet" href="static/style.css?v=fit-1680">
 </head>
 <body class="real-eval-page">
 <header class="section real-eval-page-header">

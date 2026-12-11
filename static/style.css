@@ -568,7 +568,7 @@ hr {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   font-size: 13px;
-  max-height: calc((100vh - 32px) / var(--nav-scale));
+  max-height: calc((var(--layout-h, 100vh) - 32px) / var(--nav-scale));
   overflow-y: auto;
   z-index: 50;
   box-shadow: var(--shadow);
@@ -653,18 +653,18 @@ hr {
 .sidenav a.sub:hover { color: var(--fg); background: var(--surface); }
 .sidenav a.sub.active { color: var(--accent); font-weight: 600; background: var(--accent-light); }
 
-@media (max-width: 1280px) { .sidenav { display: none; } }
+html:not(.cf-wide) .sidenav { display: none; }
 
 /* Title on one line: shrink with the available width, wrap only on small screens. */
-.hero .title { font-size: clamp(26px, calc((100vw - 64px) / 29.5), 36px); }
-@media (min-width: 1281px) { .hero .title { font-size: clamp(26px, calc((100vw - 400px) / 29.5), 36px); } }
+.hero-inner { container-type: inline-size; }
+.hero .title { font-size: clamp(26px, calc(100cqw / 30), 36px); }
 
-@media (min-width: 1281px) {
-  .section, .hero-inner, hr {
+@media all {
+  html.cf-wide body:not(.real-eval-page) :is(.section, .hero-inner, hr) {
     margin-left: max(calc((100% - var(--maxw)) / 2), 312px);
     margin-right: auto;
   }
-  .hero-inner { transform: translateX(-24px); }
+  html.cf-wide .hero-inner { transform: translateX(-24px); }
 }
 
 @media (max-width: 900px) {
