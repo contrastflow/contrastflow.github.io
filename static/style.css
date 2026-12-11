@@ -70,7 +70,7 @@ hr {
   border-radius: 999px;
   margin-bottom: 16px;
 }
-.authors  { font-size: 17px; margin: 0 0 4px; }
+.authors  { font-size: 18.5px; margin: 0 0 5px; line-height: 1.6; }
 .author   { font-weight: 600; }
 .affil    { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
 
@@ -654,6 +654,10 @@ hr {
 .sidenav a.sub.active { color: var(--accent); font-weight: 600; background: var(--accent-light); }
 
 @media (max-width: 1280px) { .sidenav { display: none; } }
+
+/* Title on one line: shrink with the available width, wrap only on small screens. */
+.hero .title { font-size: clamp(26px, calc((100vw - 64px) / 29.5), 36px); }
+@media (min-width: 1281px) { .hero .title { font-size: clamp(26px, calc((100vw - 400px) / 29.5), 36px); } }
 
 @media (min-width: 1281px) {
   .section, .hero-inner, hr {
