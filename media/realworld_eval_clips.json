@@ -24,8 +24,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_ID1_ContrastFlow_Success_ad2aa117_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID1_ContrastFlow_Success_ad2aa117_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID1_ContrastFlow_Success_ad2aa117_Low_Wrist.jpg",
-      "output_bytes": 6862970,
-      "output_sha256": "3ba9bad0c15be7bf7f1ebb3ef4ed81e72b0f190d2227fb7962654f0c2812411b",
+      "output_bytes": 6859273,
+      "output_sha256": "70942ca0d21f702ab35ab781649681ada1aa9406566642bdecb32cf601a48ad5",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -39,7 +39,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "f438e5f24a8e4cbee418a376429e5b24ab40946d4d657870080eb7e91941ad9a",
+      "previous_web_encode_sha256": "3ba9bad0c15be7bf7f1ebb3ef4ed81e72b0f190d2227fb7962654f0c2812411b",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -48,8 +48,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 114812,
-      "poster_sha256": "b5fa53afc35e5a79101df263536dea7031149f4b809c12f1db96764fd559d611"
+      "poster_output_bytes": 114813,
+      "poster_sha256": "1a48a461582d8d90df5b78f154cb5c118db20d5001895bc4bc2d4c5ff0694049"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_ID1_Baseline_Failure_032cfa53_Low_Wrist.mp4",
@@ -69,8 +69,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_ID1_Baseline_Failure_032cfa53_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID1_Baseline_Failure_032cfa53_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID1_Baseline_Failure_032cfa53_Low_Wrist.jpg",
-      "output_bytes": 6643187,
-      "output_sha256": "82d44f328893261337ba68abf908393b3fb5f26ed6f80169b59a267a1d6af77e",
+      "output_bytes": 6631252,
+      "output_sha256": "d7f579133242747852d9e5569477ce0334cf1b9dcd5e6933ed464c4c09187e56",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -84,7 +84,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "fbc3e301323cc76b69127f4b9e1f2cdf11cda312b0dd6909c9f7abffef2e47d9",
+      "previous_web_encode_sha256": "82d44f328893261337ba68abf908393b3fb5f26ed6f80169b59a267a1d6af77e",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -93,8 +93,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 113451,
-      "poster_sha256": "1d42630c6b1857fd1af4d3af1bd602694d036026424a334cdecb3a3f8cf91b38"
+      "poster_output_bytes": 113438,
+      "poster_sha256": "3e5e39c638488c4679436aead1dd2f8043a71c860c7d4644990248441457d42d"
     },
     {
       "file": "01_Cable_Insertion/ContrastFlow/Cable_ID2_ContrastFlow_Success_05c21812_Low_Wrist.mp4",
@@ -114,8 +114,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_ID2_ContrastFlow_Success_05c21812_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID2_ContrastFlow_Success_05c21812_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID2_ContrastFlow_Success_05c21812_Low_Wrist.jpg",
-      "output_bytes": 9016419,
-      "output_sha256": "6b57975e04957c96d783c8d0a55084223532243f4679adbe1efe96ebe95a2963",
+      "output_bytes": 9006921,
+      "output_sha256": "96196e9d5c20fa5a83bb3e8219dd45bffcd6372329c7e7350dc4a7385962bcba",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -129,7 +129,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "e89987cf5ec8efdae5f1b648628f7c39d46279a402079b5acdf307cdb3228214",
+      "previous_web_encode_sha256": "6b57975e04957c96d783c8d0a55084223532243f4679adbe1efe96ebe95a2963",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -138,8 +138,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 110819,
-      "poster_sha256": "1b2d578ea9e759cb4a0fb86bed1f70aff1fd5435eaf8c844e14d7c508c622ed2"
+      "poster_output_bytes": 110832,
+      "poster_sha256": "512056364ef2787296d69263fb31b9505d1965db75f469e1c823a2817fe596a2"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_ID2_Baseline_Failure_36329872_Low_Wrist.mp4",
@@ -159,8 +159,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_ID2_Baseline_Failure_36329872_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID2_Baseline_Failure_36329872_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID2_Baseline_Failure_36329872_Low_Wrist.jpg",
-      "output_bytes": 18623059,
-      "output_sha256": "3a4c7332d71709d47e11e198c748c559abd0ad4189d30630a78848e9cba7b5ab",
+      "output_bytes": 18577454,
+      "output_sha256": "18178c31b4f7f64fbeaea01ccf112fe90380f8dbc4f1123af22c20d15c3fec88",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -174,7 +174,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "5182d8989135cc238aa4e6a3330cd321a58e556659842547e5576454b53ea017",
+      "previous_web_encode_sha256": "3a4c7332d71709d47e11e198c748c559abd0ad4189d30630a78848e9cba7b5ab",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -183,8 +183,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 113121,
-      "poster_sha256": "9d2247677884691c91af6db53d307e807e6b40cc96828e2daf309423a02f53a9"
+      "poster_output_bytes": 113122,
+      "poster_sha256": "bc3bbcd60c6d18bbc96fa0ca9814d1e740315c33527d583fe2d1472d165dcbef"
     },
     {
       "file": "01_Cable_Insertion/ContrastFlow/Cable_ID3_ContrastFlow_Success_12ecc814_Low_Wrist.mp4",
@@ -204,8 +204,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_ID3_ContrastFlow_Success_12ecc814_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID3_ContrastFlow_Success_12ecc814_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID3_ContrastFlow_Success_12ecc814_Low_Wrist.jpg",
-      "output_bytes": 7489384,
-      "output_sha256": "4c35e9ecd4e44e1addaf00b5e62ba7cc1a4fef8a2456e11b5c37ef8de4204fa3",
+      "output_bytes": 7475507,
+      "output_sha256": "f90cebcff13ced5e85b04e8da16fa7eb65eddd11dcd92b980801f1b8f6fe8251",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -219,7 +219,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "7744f721d45297f1edd9c952a8bbf63b396a500112cb08e0832070a6e1631e47",
+      "previous_web_encode_sha256": "4c35e9ecd4e44e1addaf00b5e62ba7cc1a4fef8a2456e11b5c37ef8de4204fa3",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -228,8 +228,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 110415,
-      "poster_sha256": "aaa411617276f02b380574ce9dd352888803a55eea301c22a6410f0cab0e5a2d"
+      "poster_output_bytes": 110395,
+      "poster_sha256": "5666bd021d833c6c7080fc5e842874b83b51b2b295889eb80c9e2e31c8bccb76"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_ID3_Baseline_Failure_be1953ff_Low_Wrist.mp4",
@@ -249,8 +249,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_ID3_Baseline_Failure_be1953ff_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID3_Baseline_Failure_be1953ff_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID3_Baseline_Failure_be1953ff_Low_Wrist.jpg",
-      "output_bytes": 6986073,
-      "output_sha256": "d2a8be5ed56f6d8e9509805a7d9bfc2ff8cfc0001859bcbcab85af5ecc2c7225",
+      "output_bytes": 6982063,
+      "output_sha256": "34a84ce494c62b3b6ccc947fb596b632eb007354b2f28451592d4fb6992d9148",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -264,7 +264,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "2080597be797a84f1c0374100c9e4c459f59fa893dbd709ed80486083f7975ca",
+      "previous_web_encode_sha256": "d2a8be5ed56f6d8e9509805a7d9bfc2ff8cfc0001859bcbcab85af5ecc2c7225",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -273,8 +273,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 110424,
-      "poster_sha256": "76f629c8e87b98bc6d5ecc4db3a7440f7f8e8a67723a0f199e766a5ec4615e14"
+      "poster_output_bytes": 110422,
+      "poster_sha256": "b1a28432bbd48a27b3b75ba90424e5b236315d86b49f952b833cd188ef25dc3f"
     },
     {
       "file": "01_Cable_Insertion/ContrastFlow/Cable_ID4_ContrastFlow_Success_dc86d76c_Low_Wrist.mp4",
@@ -294,8 +294,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_ID4_ContrastFlow_Success_dc86d76c_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID4_ContrastFlow_Success_dc86d76c_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID4_ContrastFlow_Success_dc86d76c_Low_Wrist.jpg",
-      "output_bytes": 5328818,
-      "output_sha256": "4a7cb17c2e664a237463293f7b0652681cbe59a21c98b6afaf9a4b9d59c6c275",
+      "output_bytes": 5311024,
+      "output_sha256": "a96cdc69cb5c9aacacd12dede1db609ac280c6349f697ed8063cdf899eb5964a",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -309,7 +309,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "6dc9999c879c274f852a6193787fa3af9e3ade66f4daf5b05514605c76fa6d18",
+      "previous_web_encode_sha256": "4a7cb17c2e664a237463293f7b0652681cbe59a21c98b6afaf9a4b9d59c6c275",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -318,8 +318,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 118353,
-      "poster_sha256": "c7841c6b767c27a88bfbb8a3bc3b295860949e377c12aabbf9b76baa953c925e"
+      "poster_output_bytes": 118329,
+      "poster_sha256": "54f4a675ee4ea7e1c2089b3831814cfea9d2c2ac3f703f6bfc0d3b0382d17a07"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_ID4_Baseline_Failure_b8b8efa1_Low_Wrist.mp4",
@@ -339,8 +339,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_ID4_Baseline_Failure_b8b8efa1_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID4_Baseline_Failure_b8b8efa1_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID4_Baseline_Failure_b8b8efa1_Low_Wrist.jpg",
-      "output_bytes": 9042792,
-      "output_sha256": "09b5372fc08958cf0dfedd41a999e4350ecec38051a63e910353e25f99ae71b7",
+      "output_bytes": 9049497,
+      "output_sha256": "1c91b280511ba708f5ae970bca858a366fd67f444612bf509966f63bd48d697c",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -354,7 +354,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "57276bd7a2267b772a776b7ec8e466e02493856a1ffd4f972e3ffafeb32e203d",
+      "previous_web_encode_sha256": "09b5372fc08958cf0dfedd41a999e4350ecec38051a63e910353e25f99ae71b7",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -363,8 +363,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 110519,
-      "poster_sha256": "5c41f2e77530a75fa0215f067d0e3b006f79856f7e23c62eb3c6b8d8e8d4b3be"
+      "poster_output_bytes": 110516,
+      "poster_sha256": "2113a88bc44182eb88cd8f8bdabf5a68a776495b53d81a570dc4b5fb65719fb8"
     },
     {
       "file": "01_Cable_Insertion/ContrastFlow/Cable_ID5_ContrastFlow_Success_8fb88716_Low_Wrist.mp4",
@@ -384,8 +384,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_ID5_ContrastFlow_Success_8fb88716_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID5_ContrastFlow_Success_8fb88716_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID5_ContrastFlow_Success_8fb88716_Low_Wrist.jpg",
-      "output_bytes": 7861361,
-      "output_sha256": "0df996317b9bed00825028798d0c54471f1fe700fff80ab63f8eda53a696d641",
+      "output_bytes": 7862377,
+      "output_sha256": "3482b2fc75c486281f4a015b2ef00c66836d2a075f629222fcd3a6cadec65ed3",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -399,7 +399,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "bc5254abc5ff2984d43d46616fe0cab05a35539b5409e348a43a8df36fd75f97",
+      "previous_web_encode_sha256": "0df996317b9bed00825028798d0c54471f1fe700fff80ab63f8eda53a696d641",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -408,8 +408,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 111020,
-      "poster_sha256": "d46ac054947ad598addd6b9da017c5f7ae9cfe2301772b01abf237945fbdec7c"
+      "poster_output_bytes": 111053,
+      "poster_sha256": "8e635c2bf319db9f62cc288f695119cd6aed592cc88b49df321027434bebc4e9"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_ID5_Baseline_Failure_34a61bba_Low_Wrist.mp4",
@@ -429,8 +429,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_ID5_Baseline_Failure_34a61bba_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_ID5_Baseline_Failure_34a61bba_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_ID5_Baseline_Failure_34a61bba_Low_Wrist.jpg",
-      "output_bytes": 13484561,
-      "output_sha256": "f9ef71cf7001898b5d52dee896d5014f109b495b482726e69689c70772898d22",
+      "output_bytes": 13502161,
+      "output_sha256": "8736271bf5ca4b0357947819cca2eb69c98d916d4a0d655be74014748233909d",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -444,7 +444,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "6e41940d031deb2ed43b93cb82dc630b0f7d0de44b1d87ce2d35b71aba7d698b",
+      "previous_web_encode_sha256": "f9ef71cf7001898b5d52dee896d5014f109b495b482726e69689c70772898d22",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -453,8 +453,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 110858,
-      "poster_sha256": "85bb47585a72a407e3ef9d3778462a1e2ec820a2ab722ed6ce71b46c8efb8c15"
+      "poster_output_bytes": 110889,
+      "poster_sha256": "bbfa7bdc0a0fc2386d5ddd6f68040a8e00895bd7e1fbff1661994023bf717f8d"
     },
     {
       "file": "01_Cable_Insertion/ContrastFlow/Cable_OOD6_ContrastFlow_Success_e0ca1bc3_Low_Wrist.mp4",
@@ -474,8 +474,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_OOD6_ContrastFlow_Success_e0ca1bc3_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_OOD6_ContrastFlow_Success_e0ca1bc3_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_OOD6_ContrastFlow_Success_e0ca1bc3_Low_Wrist.jpg",
-      "output_bytes": 7196032,
-      "output_sha256": "0afe69e5b23020554c78deec260e7f7e926ca7a6864bedb36acfaf03032eee64",
+      "output_bytes": 7168553,
+      "output_sha256": "333f441b12a5f968c1ef8d22c4212df760a52e26f072baaf6002b79ed5a4bff7",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -489,7 +489,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "de7bd013d1e87b91503d10065c5819fb579dab163444a531bdd23e081b4a6069",
+      "previous_web_encode_sha256": "0afe69e5b23020554c78deec260e7f7e926ca7a6864bedb36acfaf03032eee64",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -498,8 +498,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 113587,
-      "poster_sha256": "5285c62931d21c6e40cf7611f484961324ecee45b31b0fefa3d1c9bba84fbc83"
+      "poster_output_bytes": 113545,
+      "poster_sha256": "eb27d08b39cffe38b3205e82ccb972742d6b116c877abecc0b8d839b70e9ffd6"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_OOD6_Baseline_Failure_c894b9ac_Low_Wrist.mp4",
@@ -519,8 +519,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_OOD6_Baseline_Failure_c894b9ac_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_OOD6_Baseline_Failure_c894b9ac_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_OOD6_Baseline_Failure_c894b9ac_Low_Wrist.jpg",
-      "output_bytes": 9504898,
-      "output_sha256": "8d674130f90466c0d2fcd9e55511d4a4af43204c0580e8875f87e6b66a53c067",
+      "output_bytes": 9496000,
+      "output_sha256": "04dd50d3cb8b05d6d937854bad04abfa1a81fa2138b8acf7f74fd170400f3769",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -534,7 +534,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "4f00374c83ebf3d11708045ffa77814d08cac9285ab1de4e0213d361d39f2f38",
+      "previous_web_encode_sha256": "8d674130f90466c0d2fcd9e55511d4a4af43204c0580e8875f87e6b66a53c067",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -543,8 +543,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 113187,
-      "poster_sha256": "83edcb177cc3a29fff30898a1c501bc8db2e2c8e5b095ad9daf449352d21190f"
+      "poster_output_bytes": 113177,
+      "poster_sha256": "cd914a4ef9b7637c1532447c0caafe47fb8ebf5329f13c4c2d0ff80cbec2de05"
     },
     {
       "file": "01_Cable_Insertion/ContrastFlow/Cable_OOD7_ContrastFlow_Success_5de6e732_Low_Wrist.mp4",
@@ -564,8 +564,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/ContrastFlow/Cable_OOD7_ContrastFlow_Success_5de6e732_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_OOD7_ContrastFlow_Success_5de6e732_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_OOD7_ContrastFlow_Success_5de6e732_Low_Wrist.jpg",
-      "output_bytes": 7391223,
-      "output_sha256": "2e26cbc2e49f811b95ef086066acdbd67b03f1d2812a523bfeb94972fb658cc1",
+      "output_bytes": 7400645,
+      "output_sha256": "0541740bce119a951c8c62d2a962f0cd483c32feca8a414d7af4573ed3089638",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -579,7 +579,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "e244404a5618615d81e0a8788116f3f9a8c2cda58358e132daf516b19480dfb9",
+      "previous_web_encode_sha256": "2e26cbc2e49f811b95ef086066acdbd67b03f1d2812a523bfeb94972fb658cc1",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -588,8 +588,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 114720,
-      "poster_sha256": "e67055fca8c03a22b5f898e2c572d4d96ef48fd7a4ac7aace3c645501c34ac52"
+      "poster_output_bytes": 114702,
+      "poster_sha256": "69443b5a0189f01e67748ea32864306ab79bdc14a1217b5de7ab37f2175bce8c"
     },
     {
       "file": "01_Cable_Insertion/Baseline/Cable_OOD7_Baseline_Failure_2a2cb78e_Low_Wrist.mp4",
@@ -609,8 +609,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/01_Cable_Insertion/Baseline/Cable_OOD7_Baseline_Failure_2a2cb78e_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Cable_OOD7_Baseline_Failure_2a2cb78e_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Cable_OOD7_Baseline_Failure_2a2cb78e_Low_Wrist.jpg",
-      "output_bytes": 7638365,
-      "output_sha256": "dded6a2f3a4b972270776e6411b4b78b032eba6c36ca832ba8aed2c9f38731fe",
+      "output_bytes": 7643641,
+      "output_sha256": "9e02508b29a0f830d8e597fa8f042c8929b1786d196a5bfeea5d32b6695aa4c7",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -624,7 +624,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "082cf696b93671e056867b0b8c5fb0fec167c8d0376dd531359aece5f3a2e29d",
+      "previous_web_encode_sha256": "dded6a2f3a4b972270776e6411b4b78b032eba6c36ca832ba8aed2c9f38731fe",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -633,8 +633,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 114274,
-      "poster_sha256": "7fde86bc76681a25b661d400a4347a06e113c06a3f7d3411ff1afc109ae48b5c"
+      "poster_output_bytes": 114267,
+      "poster_sha256": "4917ddbaf64b7d7c2dc6f4d014d39c3210a09f32f17e615a8d07d2c50462211e"
     },
     {
       "file": "02_Adapter_Relocation/ContrastFlow/Adapter_1to4_ContrastFlow_Success_5686a30d_Low_Wrist.mp4",
@@ -654,11 +654,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/02_Adapter_Relocation/ContrastFlow/Adapter_1to4_ContrastFlow_Success_5686a30d_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Adapter_1to4_ContrastFlow_Success_5686a30d_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Adapter_1to4_ContrastFlow_Success_5686a30d_Low_Wrist.jpg",
-      "output_bytes": 26592390,
-      "output_sha256": "2fa84fbf27563d9a1ed0b4ab310fe1697bc5e8f736db11d6447907363032c26a",
+      "output_bytes": 20953452,
+      "output_sha256": "16274059c78b31b3c7689f7303bd3c052cb7d62f954cb355536fcfa20457ccc6",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -670,7 +670,7 @@
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
       "playback_speed": 2.5,
-      "previous_web_encode_sha256": "634974f5ace67e6abbd392c1d83f9428f592fa16acab2d5592ff7ee6b0bdf04e",
+      "previous_web_encode_sha256": "a5056a3436d88e342042866ca7b0967594baeab1cca07b0c2afe211f7dbb0c1a",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -679,8 +679,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 122168,
-      "poster_sha256": "a09b68d597a4cf9aeac0dd56db681d5767ef0e958d4bc8d1389cd27b4f1a9d58"
+      "poster_output_bytes": 122143,
+      "poster_sha256": "cac3706fa03c591ffe7bad48df68a2ce6ee0a4143ff3bf6a0f471e890303ce1c"
     },
     {
       "file": "02_Adapter_Relocation/Baseline/Adapter_1to4_Baseline_Failure_6f9ae0e6_Low_Wrist.mp4",
@@ -700,11 +700,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/02_Adapter_Relocation/Baseline/Adapter_1to4_Baseline_Failure_6f9ae0e6_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Adapter_1to4_Baseline_Failure_6f9ae0e6_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Adapter_1to4_Baseline_Failure_6f9ae0e6_Low_Wrist.jpg",
-      "output_bytes": 15673331,
-      "output_sha256": "195bd8041ce6d0562280abcbb9fa085806143f6d27a872c42ac4c3d57735cd73",
+      "output_bytes": 12477074,
+      "output_sha256": "8c0fee2cd8418b4248ceb681a17e391dfd00e688016450df31c49dd73058ba91",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -715,7 +715,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "46d79531fab477315faae11de4706cfc205bc1451c88f1ea9c5324859f8bb2a6",
+      "previous_web_encode_sha256": "fd4198c372ca34a69d93d793c0a2ae4d015453445173fd8c4e1c5a68317b5d20",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -724,8 +724,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 123768,
-      "poster_sha256": "2e8ea5e242499622bb1150ebaf94285b5407e91d9b32b1d0fd9c9fee9ee78ffb"
+      "poster_output_bytes": 123761,
+      "poster_sha256": "ba11480daaa9475759e84d05f98e3e38b48379015ed49be3177cdc1e93584c8f"
     },
     {
       "file": "02_Adapter_Relocation/ContrastFlow/Adapter_2to4_ContrastFlow_Success_d57b39aa_Low_Wrist.mp4",
@@ -745,11 +745,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/02_Adapter_Relocation/ContrastFlow/Adapter_2to4_ContrastFlow_Success_d57b39aa_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Adapter_2to4_ContrastFlow_Success_d57b39aa_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Adapter_2to4_ContrastFlow_Success_d57b39aa_Low_Wrist.jpg",
-      "output_bytes": 8645057,
-      "output_sha256": "cd0f5e779366e52f0a78ef516734b3fe6d448410566efc940dff717f947af57d",
+      "output_bytes": 6920270,
+      "output_sha256": "3dd8e4c6129114a3455a49341e841965c28de24303f13c3f588a8ff466441060",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -760,7 +760,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "3283e471e4bc509c44c61e92a527d1e8e63511714d15417a82a1f786d5b80dc7",
+      "previous_web_encode_sha256": "1b7b9786a9ab511815d879a94d11b15c6bad8673810d890c758a9be8bf20940c",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -769,8 +769,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 128754,
-      "poster_sha256": "18694fc4d1c20f6a94598def3d93977fd4e22411a8a1c938adf3a6676900b21b"
+      "poster_output_bytes": 128753,
+      "poster_sha256": "5db0c2045d2a7eb4c795f4e3c0f0f7753447740c0f7d8073bca7803e66b832a0"
     },
     {
       "file": "02_Adapter_Relocation/Baseline/Adapter_2to4_Baseline_Failure_1074589d_Low_Wrist.mp4",
@@ -790,11 +790,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/02_Adapter_Relocation/Baseline/Adapter_2to4_Baseline_Failure_1074589d_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Adapter_2to4_Baseline_Failure_1074589d_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Adapter_2to4_Baseline_Failure_1074589d_Low_Wrist.jpg",
-      "output_bytes": 12844953,
-      "output_sha256": "7d73710ecece0c334c5b4e70f0361251ff379260680917aaf9301e92906d8de3",
+      "output_bytes": 10212498,
+      "output_sha256": "46c32c50a6f8c0f73719ff5dfc9b3181eec1bb1c83e8d8b516a4483207f62b7b",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -805,7 +805,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "988c1820ed47fbc1f4125807f4ad11bea7ee9531b92c14262616060aa9c1ddaa",
+      "previous_web_encode_sha256": "264c100dd11b770f0a8c3fd9b3cc9fa51cabb4479d2be9125aff1f0c8ab01eb3",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -814,8 +814,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 129287,
-      "poster_sha256": "72a4d978275be652e1453260d127f77a0aac7ebff3c35418b6d45e0c6aa92f00"
+      "poster_output_bytes": 129294,
+      "poster_sha256": "faa728e433e230ca0383f1a2c611090232331674f276c5d55dfdc37bd9645b9f"
     },
     {
       "file": "02_Adapter_Relocation/ContrastFlow/Adapter_3to4_ContrastFlow_Success_6a0a58c1_Low_Wrist.mp4",
@@ -835,11 +835,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/02_Adapter_Relocation/ContrastFlow/Adapter_3to4_ContrastFlow_Success_6a0a58c1_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Adapter_3to4_ContrastFlow_Success_6a0a58c1_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Adapter_3to4_ContrastFlow_Success_6a0a58c1_Low_Wrist.jpg",
-      "output_bytes": 7481257,
-      "output_sha256": "7de0d755a638cadd40f38721ca60826db3faa4485a65261b24547c1daa859174",
+      "output_bytes": 6123650,
+      "output_sha256": "86c82be01ea0b6193b3f4af4d375a502ee3609abf565bbaf91b89d3b03613b52",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -850,7 +850,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "57e1aecf51c94d64c868a93dec9e869c2694dad5d58c4ceaf1f8e98d75f5c343",
+      "previous_web_encode_sha256": "84fcab64ec16e3c3ca86705a00b0023813115d4abfa196e94e7c2cee61729d9a",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -859,8 +859,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 128081,
-      "poster_sha256": "233f5855ddb6df6723ef6be48455e999c90521ada7d857cbd6c03814c711292a"
+      "poster_output_bytes": 128074,
+      "poster_sha256": "133943ef991901b5f94f829531a56509f57ea834f2f28f30769cdf50082545bf"
     },
     {
       "file": "02_Adapter_Relocation/Baseline/Adapter_3to4_Baseline_Failure_1549d83e_Low_Wrist.mp4",
@@ -880,11 +880,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/02_Adapter_Relocation/Baseline/Adapter_3to4_Baseline_Failure_1549d83e_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Adapter_3to4_Baseline_Failure_1549d83e_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Adapter_3to4_Baseline_Failure_1549d83e_Low_Wrist.jpg",
-      "output_bytes": 7348816,
-      "output_sha256": "021597b9640b4fdaf674b3db9669f4fef04d88dad51c9425a896a87bca9ee77c",
+      "output_bytes": 5980004,
+      "output_sha256": "d8ebf97ed74a1b64d7c4593a95c3337a83614c5c79ca16f7145198a8b4ffb0cd",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -895,7 +895,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "524797e19867ddb5199c38b3055140ba85f7dad4f08d675859cd51a85f6f645b",
+      "previous_web_encode_sha256": "aa5ef4db7160c3fb4e7cda9b73f61838988e8088777517a9d760efbe6a81a0b1",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -904,8 +904,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 128138,
-      "poster_sha256": "b339a0663b95ee8c3d5d6554a56ef818582260bfe8187e4a1b7fcd26c22d265f"
+      "poster_output_bytes": 128109,
+      "poster_sha256": "0b7f29f80c7ef83f6adc3799b9c410d104e6bde48f497da7ac976fdf638be7ae"
     },
     {
       "file": "03_Titration/ContrastFlow/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.mp4",
@@ -925,8 +925,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/ContrastFlow/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_01_ContrastFlow_Success_bb4d4e1c_Low_Wrist.jpg",
-      "output_bytes": 22605391,
-      "output_sha256": "083f3261c515fe173b06bb1b9221716808e5747684679d8d6c5f5e0a3a4e2b4c",
+      "output_bytes": 22569832,
+      "output_sha256": "05883f9551dd3aef76f7b546141fa117dccbb208917f09c601dc55c747ed5fde",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -940,7 +940,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "7ef5fbb56fe643bb9826233b5898ee505de6c6ab065e69e7b2477726852eebf5",
+      "previous_web_encode_sha256": "083f3261c515fe173b06bb1b9221716808e5747684679d8d6c5f5e0a3a4e2b4c",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -949,8 +949,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 99694,
-      "poster_sha256": "db2c928389c777d0070134f6069236531ba9ba36ef28b4bb74313948cc86c982"
+      "poster_output_bytes": 99668,
+      "poster_sha256": "acd3463da1bf18cdd43bd20e24bbf1567b22b2ef374f5903c5861af9a3adc4e2"
     },
     {
       "file": "03_Titration/Baseline/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.mp4",
@@ -970,8 +970,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/Baseline/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_01_Baseline_Failure_b0d93866_Low_Wrist.jpg",
-      "output_bytes": 7222268,
-      "output_sha256": "9ecf60e720092da05e30bb04821cb8b35cfdf4504fbe5b157882bc76fe9c2dff",
+      "output_bytes": 7215604,
+      "output_sha256": "c47798152fb9bba95b155aa439e9c91b68863e049ae90b74e0783d833f444d92",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -985,7 +985,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "250a93393107c320035574da578bfe696e31889eebb721381a7d46d5c017d1f6",
+      "previous_web_encode_sha256": "9ecf60e720092da05e30bb04821cb8b35cfdf4504fbe5b157882bc76fe9c2dff",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -994,8 +994,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 100026,
-      "poster_sha256": "841b91af73621d4277d096fe868df25479e4333e559f15c15acf509792fba89c"
+      "poster_output_bytes": 100045,
+      "poster_sha256": "48770743f67c86d878edb906f63592a6020f9b70202809d1d460954c51d74d62"
     },
     {
       "file": "03_Titration/ContrastFlow/Titration_Config_02_ContrastFlow_Success_fa15ca10_Low_Wrist.mp4",
@@ -1015,8 +1015,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/ContrastFlow/Titration_Config_02_ContrastFlow_Success_fa15ca10_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_02_ContrastFlow_Success_fa15ca10_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_02_ContrastFlow_Success_fa15ca10_Low_Wrist.jpg",
-      "output_bytes": 19360787,
-      "output_sha256": "5ed0fbf96f7171d4622bcb4d62f18882c854052d6f8edd720c0c612f513ba4f0",
+      "output_bytes": 19355070,
+      "output_sha256": "5b38a1f5a0056e27fce5860e04020fd0c9aa641078a8346a590073b8e54ba0ca",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1030,7 +1030,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "2d2972a1e8220394d74fc1e761bb7e202456086a4bd4c055255dc437ebc289a0",
+      "previous_web_encode_sha256": "5ed0fbf96f7171d4622bcb4d62f18882c854052d6f8edd720c0c612f513ba4f0",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1039,8 +1039,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 100102,
-      "poster_sha256": "fd105d2cf9056ef7f603da18adca0985c9b4a2ef4b9e5b7262bce4c5e63ffe0f"
+      "poster_output_bytes": 100099,
+      "poster_sha256": "bfc4d85167972f439797590b8a006ba95b7ad4e07493eefc40c8306ccf125b95"
     },
     {
       "file": "03_Titration/Baseline/Titration_Config_02_Baseline_Stopping_Error_624fc51a_Low_Wrist.mp4",
@@ -1060,8 +1060,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/Baseline/Titration_Config_02_Baseline_Stopping_Error_624fc51a_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_02_Baseline_Stopping_Error_624fc51a_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_02_Baseline_Stopping_Error_624fc51a_Low_Wrist.jpg",
-      "output_bytes": 19983365,
-      "output_sha256": "6054973221a1a075ca1c17d3413db01f9c30c85907d0da780916d1925656523a",
+      "output_bytes": 19961127,
+      "output_sha256": "8a7bae286cd852dc04a3752e5fbbc8db2b3884588cc34e1e3078edecec79d469",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1075,7 +1075,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "2c4978c4409b2a18ba8f4a67830499bab5fa6a2cbf388a5a5912693ddcd24d4a",
+      "previous_web_encode_sha256": "6054973221a1a075ca1c17d3413db01f9c30c85907d0da780916d1925656523a",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1084,8 +1084,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 99595,
-      "poster_sha256": "dbe0fcfa2f113bfa0c18e77e33af6acf1ee9372d03a29ac0288223360b95e819"
+      "poster_output_bytes": 99616,
+      "poster_sha256": "220d0a096df61ab5d58b4a9e05f2543740d946e8651f0ed58388154698a2563e"
     },
     {
       "file": "03_Titration/ContrastFlow/Titration_Config_03_ContrastFlow_Success_14e9fd4d_Low_Wrist.mp4",
@@ -1105,8 +1105,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/ContrastFlow/Titration_Config_03_ContrastFlow_Success_14e9fd4d_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_03_ContrastFlow_Success_14e9fd4d_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_03_ContrastFlow_Success_14e9fd4d_Low_Wrist.jpg",
-      "output_bytes": 14827947,
-      "output_sha256": "81ee5456ae95159c48950fbaf9c2db5f755165fd426314a8bfa636cc572bdcfc",
+      "output_bytes": 14830214,
+      "output_sha256": "a98099bf0b408755d60fbec751a87337788d4ae6684312c475eea758233bc370",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1120,7 +1120,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "456df538df4203ab7d9f9c5db6f7a883f03aeb7f4211014d5e2f3cf75f7bacae",
+      "previous_web_encode_sha256": "81ee5456ae95159c48950fbaf9c2db5f755165fd426314a8bfa636cc572bdcfc",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1129,8 +1129,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 100356,
-      "poster_sha256": "55a4f6b2e17c8c433486e06b91cfe218bf5d38fe8e6fbc6c87dd37ea5045c82d"
+      "poster_output_bytes": 100382,
+      "poster_sha256": "059929277b2f35d2d259593b0ca3a251edca8bb13f060ae67e73bcf028a91177"
     },
     {
       "file": "03_Titration/Baseline/Titration_Config_03_Baseline_Failure_e5547fcb_Low_Wrist.mp4",
@@ -1150,8 +1150,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/Baseline/Titration_Config_03_Baseline_Failure_e5547fcb_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_03_Baseline_Failure_e5547fcb_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_03_Baseline_Failure_e5547fcb_Low_Wrist.jpg",
-      "output_bytes": 8748780,
-      "output_sha256": "fb40c7c8fda431ef74f16c5b1a0d3d11e047dc7b1740e5cf77df62bd400cbd9b",
+      "output_bytes": 8745871,
+      "output_sha256": "abb630d5d29a33c209248441d1918f7d8e4d74307ef7f5be12a7f196060ac89f",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1165,7 +1165,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "818c0572ed657357029c1263fcf662ff5c384ed3ec0e3375c58ee2f1f1e0655e",
+      "previous_web_encode_sha256": "fb40c7c8fda431ef74f16c5b1a0d3d11e047dc7b1740e5cf77df62bd400cbd9b",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1174,8 +1174,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 102848,
-      "poster_sha256": "ade3e828c3c37e13235072abb6f5dd6c7fb9ed025564af25ce2d69d676bec1fd"
+      "poster_output_bytes": 102861,
+      "poster_sha256": "2e167198177ce3f2727a1525db71f18c3aa23466c2f07a701a97310c9083aba9"
     },
     {
       "file": "03_Titration/ContrastFlow/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.mp4",
@@ -1195,8 +1195,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/ContrastFlow/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_04_ContrastFlow_Success_f047bd0b_Low_Wrist.jpg",
-      "output_bytes": 27379724,
-      "output_sha256": "53b0c84db45db8047ca5eef020bb53ccea9695507dfbc95d2338b45b618ac7ef",
+      "output_bytes": 27630957,
+      "output_sha256": "f758d70310f12335ab5b0ce6ed40fea57c682a9b5a777689343e8b86c99685f4",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1210,7 +1210,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "3d8ce4483929fc1ffb66315c617a0054e38e463ecae22f3736eecf4bac4b25d6",
+      "previous_web_encode_sha256": "53b0c84db45db8047ca5eef020bb53ccea9695507dfbc95d2338b45b618ac7ef",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1219,8 +1219,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 103591,
-      "poster_sha256": "dd3193b17844a015d76b03c1a1fe70cd8ec0740c5985ec4199f5b61fdbd34416"
+      "poster_output_bytes": 103556,
+      "poster_sha256": "66b0ef12b3ec6d465a6892c61e76c09c04c86c5e5d19433aca3c6ebc7b62fff6"
     },
     {
       "file": "03_Titration/Baseline/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.mp4",
@@ -1240,8 +1240,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/Baseline/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_04_Baseline_Failure_403383a3_Low_Wrist.jpg",
-      "output_bytes": 12482384,
-      "output_sha256": "ab3b291e5d9426034a2e57b79467dd39c16ffaa9e1bc815d0eec37ec038d0939",
+      "output_bytes": 12494457,
+      "output_sha256": "b69f5f8b614a002d0e62692ccba1996bd85ac54487226bd4426a42149ae771c2",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1255,7 +1255,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "7d7b47dc1f372f0acd8c031603df2e7e4dd528fd3b1266fa30fddb8bfa17af8d",
+      "previous_web_encode_sha256": "ab3b291e5d9426034a2e57b79467dd39c16ffaa9e1bc815d0eec37ec038d0939",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1264,8 +1264,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 103087,
-      "poster_sha256": "85765f8dbb45bf98bcc2f6acafe1efecffa8f592025f2857df148768b80f6b38"
+      "poster_output_bytes": 103045,
+      "poster_sha256": "520eaae1812bd182d9db16a9d666ff059e1042f48d1614c78e9389c24dfc79b0"
     },
     {
       "file": "03_Titration/ContrastFlow/Titration_Config_05_ContrastFlow_Success_ec870fab_Low_Wrist.mp4",
@@ -1285,8 +1285,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/ContrastFlow/Titration_Config_05_ContrastFlow_Success_ec870fab_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_05_ContrastFlow_Success_ec870fab_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_05_ContrastFlow_Success_ec870fab_Low_Wrist.jpg",
-      "output_bytes": 20008241,
-      "output_sha256": "283a1fad207752c535335f56fdb98e3a37e4908ff0991b6955564004957a3368",
+      "output_bytes": 20007062,
+      "output_sha256": "15e43bc424ae8f2cf8a0cebf0dbfc26bd4b39a86c265129717c9cd6e30f582d3",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1300,7 +1300,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "576f5f2ba483dccecd393fe19f115e20193d831f16ffc6319d7a4ccd6d8d6cd1",
+      "previous_web_encode_sha256": "283a1fad207752c535335f56fdb98e3a37e4908ff0991b6955564004957a3368",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1309,8 +1309,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 99387,
-      "poster_sha256": "d1b073c19f9d0ed6d3a8792f752a56b68ee5888e0f51d30a842c5ecc306492a4"
+      "poster_output_bytes": 99376,
+      "poster_sha256": "9e135adc9d501149a020bcd1daf6999266cad194b77fde1fccc79a4377acb231"
     },
     {
       "file": "03_Titration/Baseline/Titration_Config_05_Baseline_Failure_50c403e7_Low_Wrist.mp4",
@@ -1330,8 +1330,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/Baseline/Titration_Config_05_Baseline_Failure_50c403e7_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_05_Baseline_Failure_50c403e7_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_05_Baseline_Failure_50c403e7_Low_Wrist.jpg",
-      "output_bytes": 9840103,
-      "output_sha256": "87e733fb818f3f2d9c6f89395e344f90da408d92f590b5454928bea4dcd9ce4a",
+      "output_bytes": 9852391,
+      "output_sha256": "0d60dfce681685dc9d866bf6576869915d4e5082fa5cdd9dd405ecfbdd879338",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1345,7 +1345,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "212450344c500429d440bc742a070c40be850c902f9c559216729aee69e5ecc4",
+      "previous_web_encode_sha256": "87e733fb818f3f2d9c6f89395e344f90da408d92f590b5454928bea4dcd9ce4a",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1354,8 +1354,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 105054,
-      "poster_sha256": "55beaf7f9b27b9e46377b9e13b65109d9eef04f411e54f0d9ffa7dabb4321b00"
+      "poster_output_bytes": 105050,
+      "poster_sha256": "0c1370c2a9dcef27765d85c5cfb91ee77f3d8805710be118e96053d9a9cf88c9"
     },
     {
       "file": "03_Titration/ContrastFlow/Titration_Config_06_ContrastFlow_Success_f04f7f64_Low_Wrist.mp4",
@@ -1375,8 +1375,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/ContrastFlow/Titration_Config_06_ContrastFlow_Success_f04f7f64_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_06_ContrastFlow_Success_f04f7f64_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_06_ContrastFlow_Success_f04f7f64_Low_Wrist.jpg",
-      "output_bytes": 27631931,
-      "output_sha256": "b9725d03058aa8d2d634f11693f9e9d97ee171e47610a1bf4cf7d711a6af8b26",
+      "output_bytes": 27593944,
+      "output_sha256": "d1a9b7cb3d0bde0a14eb61e05a0dee2d374f5c21e09b59dea159542542d37cc5",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1390,7 +1390,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "1aa4d31bbe95bbb4df26a67be8da923c60f08b1169b1b369952430679e70ebe6",
+      "previous_web_encode_sha256": "b9725d03058aa8d2d634f11693f9e9d97ee171e47610a1bf4cf7d711a6af8b26",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1399,8 +1399,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 100977,
-      "poster_sha256": "c3f263db62f45e3fa72946e0294d7b129c01394e5f5c6f7449721ddbeb491e21"
+      "poster_output_bytes": 100981,
+      "poster_sha256": "026c0ca131da0483bb04ea8f7bb9d4a3796370a654a1acd960e748afb0da3818"
     },
     {
       "file": "03_Titration/Baseline/Titration_Config_06_Baseline_Failure_c2f5764b_Low_Wrist.mp4",
@@ -1420,8 +1420,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/03_Titration/Baseline/Titration_Config_06_Baseline_Failure_c2f5764b_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Titration_Config_06_Baseline_Failure_c2f5764b_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Titration_Config_06_Baseline_Failure_c2f5764b_Low_Wrist.jpg",
-      "output_bytes": 22286228,
-      "output_sha256": "cf69efa632a62b5bf30c4c32de6bb506258755c316b425a5f1bf1ea89f4f3ec6",
+      "output_bytes": 22308413,
+      "output_sha256": "a761a0af851ac3d92bc90e1f45efe627aaf50e9dfa9a46a289bd7264b17c110f",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1435,7 +1435,7 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "77d568666c16d1cfabca2e6bb73d526b14852787a7b125bd243a836b9fce159b",
+      "previous_web_encode_sha256": "cf69efa632a62b5bf30c4c32de6bb506258755c316b425a5f1bf1ea89f4f3ec6",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
@@ -1444,8 +1444,8 @@
         "lossless_entropy_optimization": true,
         "progressive": true
       },
-      "poster_output_bytes": 96848,
-      "poster_sha256": "229a3265d1a7c6021fd3802952293ae134ab143b44d4a818e3f0034c95fcc97d"
+      "poster_output_bytes": 96814,
+      "poster_sha256": "5da31bd5a7b5e3b56c580ef830716000dad06c13e30ea07b29a723867188cca1"
     },
     {
       "file": "04_Centrifuge/ContrastFlow/Centrifuge_P1_ContrastFlow_Success_fefe69d0_Low_Wrist.mp4",
@@ -1465,11 +1465,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/ContrastFlow/Centrifuge_P1_ContrastFlow_Success_fefe69d0_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P1_ContrastFlow_Success_fefe69d0_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P1_ContrastFlow_Success_fefe69d0_Low_Wrist.jpg",
-      "output_bytes": 43978162,
-      "output_sha256": "1ab87484525777be755731f20104769922124eda18c29a30ad01611d4a5f29db",
+      "output_bytes": 37479741,
+      "output_sha256": "761bfa9a66a1ce96614404e3be8acbe262365095e135b5d9f8bfa302bbbc2e20",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -1480,15 +1480,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "e54e73ac1ae56d706846a3e0be62db9af1ee316b6b8b302e72c282204113befc",
+      "previous_web_encode_sha256": "b2355229418ba96740186de3396dd7ae98bc6385887ba9a1054804e8e76c3b4a",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 221124,
-      "poster_sha256": "08a7f66a47a54bb37b9bc74dea842a875664b4a8af800ec7878873a0d49859b4"
+      "poster_output_bytes": 225467,
+      "poster_sha256": "8b8f3d0cb091420cb65d16b351a8eeec3fbd5c2674f2df94e30139532e37087d"
     },
     {
       "file": "04_Centrifuge/Baseline/Centrifuge_P1_Baseline_Failure_a5f9ecdb_Low_Wrist.mp4",
@@ -1508,11 +1508,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/Baseline/Centrifuge_P1_Baseline_Failure_a5f9ecdb_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P1_Baseline_Failure_a5f9ecdb_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P1_Baseline_Failure_a5f9ecdb_Low_Wrist.jpg",
-      "output_bytes": 14064588,
-      "output_sha256": "3e27a87f409addf230136e92e7b4a3e0485eb1ae34e9e0c278302101e1380118",
+      "output_bytes": 12038091,
+      "output_sha256": "4e4e3583e67bc263441fa724e9bb550fb241d5b46d8000b596216515a08dbc93",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -1523,15 +1523,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "90022aac3346882b6efa57ba4f99d59da1528a2eb6b198ec3d2fd5d280abd67b",
+      "previous_web_encode_sha256": "ac9af41e6e1befa745f0657905769c508064f8f514e75b5091a300780d5d58a7",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 223824,
-      "poster_sha256": "656a74763350e672d2e91107eb9e3b0b51c9e5e1d495a9b48ea4cd330ec914b2"
+      "poster_output_bytes": 228346,
+      "poster_sha256": "d78492283127d474db4a8d3dc699543b34d29f5d1213365cf1c23e6de59060bc"
     },
     {
       "file": "04_Centrifuge/ContrastFlow/Centrifuge_P2_ContrastFlow_Success_03e5e0dd_Low_Wrist.mp4",
@@ -1551,11 +1551,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/ContrastFlow/Centrifuge_P2_ContrastFlow_Success_03e5e0dd_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P2_ContrastFlow_Success_03e5e0dd_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P2_ContrastFlow_Success_03e5e0dd_Low_Wrist.jpg",
-      "output_bytes": 41204064,
-      "output_sha256": "a6335975bb0ce2a09ce051a20663a8b8d4b98077245ffd1724d4565ab662faaa",
+      "output_bytes": 35010142,
+      "output_sha256": "7df960115444b7852660be0354e2b7912fc4030b82b7ce88d4dc24bc4e61aa74",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -1566,15 +1566,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "df93722fa78a2d4fb11c485c3a2613bf697353a144f60d07c4ba4b0d12f58596",
+      "previous_web_encode_sha256": "612129ea82b80e22239396ae6306d022dea3a5d4e10ed8850799187c332220f6",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 221192,
-      "poster_sha256": "d0175ca0afc06cc731dbb601010a3954db4fe1bb98ce4ef938a485670b66e0a9"
+      "poster_output_bytes": 225496,
+      "poster_sha256": "e4552fd10ba2df802039513c9c26b0bb801f3cde274cbbb1a297674fd15c4073"
     },
     {
       "file": "04_Centrifuge/Baseline/Centrifuge_P2_Baseline_Failure_283e473f_Low_Wrist.mp4",
@@ -1594,8 +1594,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/Baseline/Centrifuge_P2_Baseline_Failure_283e473f_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P2_Baseline_Failure_283e473f_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P2_Baseline_Failure_283e473f_Low_Wrist.jpg",
-      "output_bytes": 44619677,
-      "output_sha256": "afa7bbccb5bf5ccc6538c71b91f7fdcf2442cc5fdaeadfb4997cd9e798b14cd3",
+      "output_bytes": 44584228,
+      "output_sha256": "fdd99757c4e0c7cacd882be5d05f4f9b280d3e5a424cfdd1eed9e8bfa4c9e5ac",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1609,15 +1609,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "d2c0e0591b6f64ba5c568678743ff8742e8d68aefb5a89a2c069367754cfce0a",
+      "previous_web_encode_sha256": "afa7bbccb5bf5ccc6538c71b91f7fdcf2442cc5fdaeadfb4997cd9e798b14cd3",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 217913,
-      "poster_sha256": "e71db9adaa2d462e523366aa4781b12998ab96f9d7dfdf9f08d257103a11aadf"
+      "poster_output_bytes": 221253,
+      "poster_sha256": "710a03960a2555c5e69cd7b7c320ed9fd7d86f653497df7d7c819f49c7ad81d7"
     },
     {
       "file": "04_Centrifuge/ContrastFlow/Centrifuge_P3_ContrastFlow_Success_b754a0b5_Low_Wrist.mp4",
@@ -1637,8 +1637,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/ContrastFlow/Centrifuge_P3_ContrastFlow_Success_b754a0b5_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P3_ContrastFlow_Success_b754a0b5_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P3_ContrastFlow_Success_b754a0b5_Low_Wrist.jpg",
-      "output_bytes": 51578822,
-      "output_sha256": "ea84986f5f37e5e6c0b0984edb3ac6ec4f3163b68620f66ef870a62d151c715b",
+      "output_bytes": 51612111,
+      "output_sha256": "551d6024f9ea4f6e7a04f44c1c0d043e21704fda8f185cb87f0200769881e010",
       "encoding": {
         "codec": "h264",
         "crf": 20,
@@ -1652,15 +1652,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "405a14042747d9185fd0510c6e935780ec2de1fc641f38dc2c0c9d8cb562cdcf",
+      "previous_web_encode_sha256": "ea84986f5f37e5e6c0b0984edb3ac6ec4f3163b68620f66ef870a62d151c715b",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 217039,
-      "poster_sha256": "8bc71131eb7eb54c2c0abd264ae2d68dceda15b948e665485e1a54a8c3af9acb"
+      "poster_output_bytes": 222409,
+      "poster_sha256": "c282df5679d93e58f44ca1248b63aff282c3c71aeba4191eb15493f2f997abee"
     },
     {
       "file": "04_Centrifuge/Baseline/Centrifuge_P3_Baseline_Failure_833fc4ac_Low_Wrist.mp4",
@@ -1680,8 +1680,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/Baseline/Centrifuge_P3_Baseline_Failure_833fc4ac_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P3_Baseline_Failure_833fc4ac_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P3_Baseline_Failure_833fc4ac_Low_Wrist.jpg",
-      "output_bytes": 48894568,
-      "output_sha256": "5aa62bff169a31cac35fdb04ba210e168061c8d47c3f3986e35aef9a78ad6256",
+      "output_bytes": 48930551,
+      "output_sha256": "7f79bbdc7f8cdab95b893e77ca94c8346d8d83609eee4d759b14f5f90ee3a8a6",
       "encoding": {
         "codec": "h264",
         "crf": 20,
@@ -1695,15 +1695,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "3cbcca1371d0b9e884f5d4d1779943c8828222209fad0d08436801c9b707cbb7",
+      "previous_web_encode_sha256": "5aa62bff169a31cac35fdb04ba210e168061c8d47c3f3986e35aef9a78ad6256",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 218681,
-      "poster_sha256": "042b984473b36f1661c4777c9c0d1f38fdcb6af949cae11edce0ac2e53f64030"
+      "poster_output_bytes": 223782,
+      "poster_sha256": "8d617e1fec967524d01f3db0db98633f02bfa65ff3cff5299040c6a8d0680bfe"
     },
     {
       "file": "04_Centrifuge/ContrastFlow/Centrifuge_P4_ContrastFlow_Success_dd08df2e_Low_Wrist.mp4",
@@ -1723,8 +1723,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/ContrastFlow/Centrifuge_P4_ContrastFlow_Success_dd08df2e_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P4_ContrastFlow_Success_dd08df2e_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P4_ContrastFlow_Success_dd08df2e_Low_Wrist.jpg",
-      "output_bytes": 52250867,
-      "output_sha256": "f61e4126aa5d3c71e3fb801ff7dc9fba2f84f3225f54b05da952a65e9508c191",
+      "output_bytes": 52252001,
+      "output_sha256": "6ca7deffeb3d25ea83e75025f27e08bf25294941f60d5f3ece991492e1f2caa4",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1738,15 +1738,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "ae9f1fc1e95d6da836456ee43efcdcfb9bb7f5b7619ed7c657983d00cdf7df89",
+      "previous_web_encode_sha256": "f61e4126aa5d3c71e3fb801ff7dc9fba2f84f3225f54b05da952a65e9508c191",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 222173,
-      "poster_sha256": "9358b0dfc2f755be95a20516c23785abf7f9eb8d9d65a9fbd4bd0fac40396ec1"
+      "poster_output_bytes": 226587,
+      "poster_sha256": "db73add585758d9da32bbf6de81916ec8c74892c461c04ca2c8993bd79019f13"
     },
     {
       "file": "04_Centrifuge/Baseline/Centrifuge_P4_Baseline_Failure_22175f7f_Low_Wrist.mp4",
@@ -1766,8 +1766,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/Baseline/Centrifuge_P4_Baseline_Failure_22175f7f_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P4_Baseline_Failure_22175f7f_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P4_Baseline_Failure_22175f7f_Low_Wrist.jpg",
-      "output_bytes": 64146092,
-      "output_sha256": "40c3cee2ae227119644339ed8db86980b94f3c6cb8c32e52c8ee460123285822",
+      "output_bytes": 64239089,
+      "output_sha256": "80b4dd13b93c411ec0c5ecb5f9b57d0a7ee53fc2eb9c3e16fc562ab3c6cf0138",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1781,15 +1781,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "f391b055bf0bdab19e2a76417e72c5699eee0b25a92da852b3481c4e2f530cf4",
+      "previous_web_encode_sha256": "40c3cee2ae227119644339ed8db86980b94f3c6cb8c32e52c8ee460123285822",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 222948,
-      "poster_sha256": "220d0042cb753594d3098c681e9bec9d65b880fcf71ad98f95b8c5e655228226"
+      "poster_output_bytes": 227488,
+      "poster_sha256": "bfb0a6ac9b2885bde2a510670bed13c9c7fe52dd4d5bc512fd422cb2b9bdc972"
     },
     {
       "file": "04_Centrifuge/ContrastFlow/Centrifuge_P5_ContrastFlow_Success_9c61ea8e_Low_Wrist.mp4",
@@ -1809,11 +1809,11 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/ContrastFlow/Centrifuge_P5_ContrastFlow_Success_9c61ea8e_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P5_ContrastFlow_Success_9c61ea8e_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P5_ContrastFlow_Success_9c61ea8e_Low_Wrist.jpg",
-      "output_bytes": 37088164,
-      "output_sha256": "4cb0c60190f5dfc1dd97e5014137ecdb55eec40e3cbd5c4e6f983fda5d09fde5",
+      "output_bytes": 31574882,
+      "output_sha256": "0652fc9176727c51ed396e0cb6152a5c5ad17cd6446c8bd4fe580b35640c573d",
       "encoding": {
         "codec": "h264",
-        "crf": 18,
+        "crf": 19,
         "preset": "slow",
         "pixel_format": "yuv420p",
         "faststart": true,
@@ -1824,15 +1824,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "a4ca14521ac0ad8704e012e21f1a4314e5431c9baa157f599fe3647c820510e8",
+      "previous_web_encode_sha256": "572369f1a4dcdc99f471a9cc5bb6516cf4848be7d317749e77a0c50c5f3f2e3e",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 222770,
-      "poster_sha256": "4db213c95286413dcc8ce18d25736609df19876ed08e07a113e43b71bec2fb94"
+      "poster_output_bytes": 227000,
+      "poster_sha256": "49d7d04fed55f8d2a2dfbb69d15969cc370f9494401cac3ad80e399a4278e15d"
     },
     {
       "file": "04_Centrifuge/Baseline/Centrifuge_P5_Baseline_Failure_48bf7da1_Low_Wrist.mp4",
@@ -1852,8 +1852,8 @@
       "source_file": "ContrastFlow_Final_Website_Videos_42_Low_Wrist_20261123/04_Centrifuge/Baseline/Centrifuge_P5_Baseline_Failure_48bf7da1_Low_Wrist.mp4",
       "video_asset": "static/videos/realworld-eval/Centrifuge_P5_Baseline_Failure_48bf7da1_Low_Wrist.mp4",
       "poster_asset": "static/videos/realworld-eval/Centrifuge_P5_Baseline_Failure_48bf7da1_Low_Wrist.jpg",
-      "output_bytes": 38130592,
-      "output_sha256": "d5b175ad325cdad00756ee9c47b350509dec03d1ec7fa4d0cb1e064cdff62342",
+      "output_bytes": 38107306,
+      "output_sha256": "c96e2a4aafd095c58db6ae462cd2b950396b729bd9a9160339dc1044f1a08898",
       "encoding": {
         "codec": "h264",
         "crf": 18,
@@ -1867,15 +1867,15 @@
         "filter": "curves=master='0/0 0.12/0.16 0.30/0.38 0.55/0.62 0.80/0.83 1/1',unsharp=5:5:0.25:5:5:0",
         "source": "Original high-quality Low_Wrist export; not a re-encode of the prior website asset."
       },
-      "previous_web_encode_sha256": "8de96206517a546fce026b32c1b2152c819a5bcf27c31d74175d585baf8ca5e3",
+      "previous_web_encode_sha256": "d5b175ad325cdad00756ee9c47b350509dec03d1ec7fa4d0cb1e064cdff62342",
       "poster_encoding": {
         "format": "JPEG",
         "quality": 1,
         "pixel_format": "yuvj444p",
         "native_dimensions": true
       },
-      "poster_output_bytes": 223588,
-      "poster_sha256": "d4943a2fc8dc8c7e0bae2a2faaf5d83d03d6cba72fd0bfc1785d23c6547bcd30"
+      "poster_output_bytes": 227721,
+      "poster_sha256": "12627a0069961303dfc1e7adbcc5999970110b478a0b814bf20146e685e06618"
     }
   ],
   "playback_speed_overrides": {
@@ -1886,6 +1886,10 @@
     "source_preview": "2026-11-23 approved before/after previews",
     "render_source": "Original high-quality exports",
     "minimum_quality": "Native-resolution H.264 slow, per-clip CRF settings recorded below.",
-    "web_delivery": "Original-source native-resolution H.264 slow exports: CRF 18, with CRF 20 for the largest centrifuge orientation-3 pair to accommodate the complete final simulation content within the GitHub Pages size limit."
+    "web_delivery": "Native-resolution H.264 slow exports from original recordings. CRF values are recorded per clip. The wrist view is rotated 180 degrees after enhancement."
+  },
+  "camera_rotation_degrees": {
+    "low": 0,
+    "wrist": 180
   }
 }
